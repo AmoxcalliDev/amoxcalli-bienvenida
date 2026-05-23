@@ -1,10 +1,10 @@
-# 🏛️ Bienvenido a AmoxcalliDev
+# 🏛️ Bienvenido a Amoxcalli
 
-¡Qué onda! 👋 Bienvenido a **AmoxcalliDev**, una organización open source nacida en México, creada para el mundo, dedicada a preservar código y crear proyectos de código abierto.
+¡Qué onda! 👋 Bienvenido a **Amoxcalli**, una organización open source nacida en México, creada para el mundo, dedicada a preservar código y crear proyectos de código abierto.
 
-Este repositorio es tu primer paso para unirte a nuestra comunidad. Aquí harás tu primer pull request y te convertirás en contribuidor oficial de AmoxcalliDev.
+Este repositorio es tu primer paso para unirte a nuestra comunidad. Aquí harás tu primer pull request y te convertirás en contribuidor oficial de Amoxcalli.
 
-## 🎯 ¿Qué es AmoxcalliDev?
+## 🎯 ¿Qué es Amoxcalli?
 
 > *"Amoxcalli" - Del náhuatl: Casa de libros, biblioteca. Nuestro espacio digital donde preservamos y compartimos el conocimiento del código.*
 
@@ -22,8 +22,8 @@ Haz click en el botón "Fork" en la esquina superior derecha de esta página.
 
 ### Paso 2: Clona tu fork
 ```bash
-git clone https://github.com/TU-USUARIO/amoxcalli-bienvenida.git
-cd amoxcalli-bienvenida
+git clone https://github.com/TU-USUARIO/bienvenida.git
+cd bienvenida
 ```
 
 ### Paso 3: Crea una rama nueva
@@ -60,7 +60,7 @@ Usa el siguiente formato (puedes ver el ejemplo en `contributors/example.json`):
 ### Paso 5: Commit y push
 ```bash
 git add contributors/tu-usuario.json
-git commit -m "feat: agregando mi presentación a AmoxcalliDev"
+git commit -m "feat: agregando mi presentación a Amoxcalli"
 git push origin mi-presentacion
 ```
 
@@ -70,11 +70,11 @@ Ve a tu fork en GitHub y haz click en "Compare & pull request".
 Asegúrate de seguir nuestra [Guía de Contribución](https://github.com/AmoxcalliDev/.github/blob/main/CONTRIBUTING.md) para el formato correcto del PR.
 
 ### Paso 7: ¡Espera la revisión! 🎉
-Un miembro del equipo revisará tu PR. Una vez aprobado, ¡serás oficialmente un contribuidor de AmoxcalliDev!
+Un miembro del equipo revisará tu PR. Una vez aprobado, ¡serás oficialmente un contribuidor de Amoxcalli!
 
 ## 📋 Código de Conducta
 
-Al contribuir a AmoxcalliDev, aceptas seguir nuestro [Código de Conducta](https://github.com/AmoxcalliDev/.github/blob/main/CODE_OF_CONDUCT.md). Por favor, léelo antes de participar.
+Al contribuir a Amoxcalli, aceptas seguir nuestro [Código de Conducta](https://github.com/AmoxcalliDev/.github/blob/main/CODE_OF_CONDUCT.md). Por favor, léelo antes de participar.
 
 ## 🚀 ¿Qué sigue?
 
@@ -107,7 +107,7 @@ Una vez que seas contribuidor:
 
 ## 🎖️ Contribuidores
 
-Gracias a todas las personas que han contribuido a AmoxcalliDev:
+Gracias a todas las personas que han contribuido a Amoxcalli:
 
 <!-- Lista generada automáticamente -->
 Consulta la carpeta `contributors/` para ver todos nuestros miembros.
